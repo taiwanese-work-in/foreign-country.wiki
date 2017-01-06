@@ -13,3 +13,10 @@
 ## 簽證相關問題
 
 * 從國外[[入境第三方國家觀光]]
+
+## 各國資訊
+
+* [澳洲](https://github.com/taiwanese-work-in/australia/wiki)
+* [印尼](https://github.com/taiwanese-work-in/indonesia/wiki)
+* [日本](https://github.com/taiwanese-work-in/japan/wiki)
+* [新加坡](https://github.com/taiwanese-work-in/singapore/wiki)
