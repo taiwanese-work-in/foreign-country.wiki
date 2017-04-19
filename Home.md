@@ -14,6 +14,13 @@
 
 * 從國外[[入境第三方國家觀光]]
 
+## 薪水與生活水平
+
+參考以下兩個網站：
+
+* [Cost of Living](https://www.numbeo.com/cost-of-living/)
+* [Moving abroad, what salary to aim for?](http://rkh.im/move)
+
 ## 各國資訊
 
 * [澳洲](https://github.com/taiwanese-work-in/australia/wiki)
