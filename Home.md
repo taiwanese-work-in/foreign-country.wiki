@@ -19,7 +19,7 @@
 參考以下兩個網站：
 
 * [Cost of Living](https://www.numbeo.com/cost-of-living/)
-* [Moving abroad, what salary to aim for?](http://rkh.im/move) (可能已關站)
+* ~~[Moving abroad, what salary to aim for?](http://rkh.im/move)~~ (已關站)
 
 ## 各國資訊
 
